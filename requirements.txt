@@ -1,0 +1,13 @@
+# Python 3.7; install torch, torchvision, mmcv-full and pydensecrf separately.
+mmsegmentation==0.19.0
+numpy==1.21.6
+opencv-python==4.12.0.88
+Pillow==9.5.0
+scipy==1.7.3
+regex==2024.4.16
+ftfy==6.1.1
+timm==0.3.2
+einops==0.6.1
+scikit-image==0.19.3
+yapf==0.30.0
+tqdm==4.67.1
